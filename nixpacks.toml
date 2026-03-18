@@ -1,8 +1,12 @@
 [phases.setup]
-nixPkgs = ["python312", "python312Packages.pip", "freetype", "libpng", "pkg-config", "gcc"]
+nixPkgs = ["python312", "freetype", "libpng", "pkg-config", "gcc"]
 
 [phases.install]
-cmds = ["pip install -r requirements.txt"]
+cmds = [
+  "python3.12 -m venv /opt/venv",
+  "/opt/venv/bin/pip install --upgrade pip",
+  "/opt/venv/bin/pip install -r requirements.txt"
+]
 
 [start]
-cmd = "python bot.py"
+cmd = "/opt/venv/bin/python bot.py"
