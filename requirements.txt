@@ -1,0 +1,12 @@
+ccxt
+pandas
+scikit-learn
+python-telegram-bot
+requests
+numpy
+joblib
+colorlog
+python-dotenv
+openai
+matplotlib
+firebase-admin
