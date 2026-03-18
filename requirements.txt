@@ -1,7 +1,7 @@
 ccxt
 pandas
 scikit-learn
-python-telegram-bot
+python-telegram-bot[job-queue]
 requests
 numpy
 joblib
